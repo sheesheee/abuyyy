@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Artikel Edukasi | InternetCerdas</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/image/logo.png">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+  <div class="container-fluid px-4 d-flex align-items-center">
+
+    <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+      <img src="assets/image/logo.png" width="30" class="me-2" alt="InternetCerdas">
+      InternetCerdas
+    </a>
+
+    <!-- DARK MODE MOBILE -->
+    <button
+      id="darkToggleMobile"
+      class="btn btn-outline-light btn-sm ms-auto me-2 d-lg-none dark-toggle"
+      onclick="toggleDarkMode()"
+      aria-label="Toggle dark mode"
+      data-bs-toggle="tooltip"               
+      data-bs-placement="bottom"             
+      title="Aktifkan / Nonaktifkan Dark Mode"> 
+      🌙
+    </button>
+
+
+    <!-- TOGGLER -->
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#mainNavbar"
+      aria-controls="mainNavbar"
+      aria-expanded="false"
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- COLLAPSE -->
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+        <li class="nav-item"><a class="nav-link" href="materi.html">Materi</a></li>
+        <li class="nav-item"><a class="nav-link" href="edukasi.html">Edukasi</a></li>
+        <li class="nav-item"><a class="nav-link active" href="#">Artikel</a></li>
+        <li class="nav-item"><a class="nav-link" href="video.html">Video</a></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+      </ul>
+
+      <!-- DARK MODE DESKTOP -->
+      <button
+        id="darkToggleDesktop"
+        class="btn btn-outline-light btn-sm ms-lg-3 d-none d-lg-inline dark-toggle"
+        onclick="toggleDarkMode()"
+        aria-label="Toggle dark mode"
+        data-bs-toggle="tooltip"               
+        data-bs-placement="bottom"             
+        title="Aktifkan / Nonaktifkan Dark Mode"> 
+        🌙
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO ARTIKEL -->
+<header class="bg-light py-5">
+  <div class="container text-center">
+
+    <h1 class="fw-bold mb-2">Artikel Edukasi Digital</h1>
+    <p class="text-muted mb-4">
+      Wawasan seputar literasi digital dan internet sehat
+    </p>
+
+    <img
+      src="assets/image/artikel.jpg"
+      alt="Ilustrasi Literasi Digital"
+      class="img-fluid rounded shadow"
+      style="max-width: 520px;"
+    >
+
+  </div>
+</header>
+
+<!-- ARTIKEL -->
+<section class="py-5">
+  <div class="container">
+
+    <div class="row justify-content-center">
+      <div class="col-md-9 col-lg-8">
+
+        <h2 class="fw-bold mb-4">
+          Literasi Digital dan Internet Sehat
+        </h2>
+
+        <!-- LITERASI DIGITAL -->
+        <p>
+          Literasi digital adalah kemampuan individu dalam memahami, menggunakan,
+          dan memanfaatkan teknologi digital secara bijak, aman, dan bertanggung jawab.
+          Di era modern, literasi digital menjadi keterampilan penting karena internet
+          telah menyatu dengan berbagai aspek kehidupan, mulai dari pendidikan,
+          komunikasi, hingga aktivitas ekonomi.
+        </p>
+
+        <!-- INTERNET SEHAT -->
+        <p>
+          Internet sehat merujuk pada cara menggunakan internet secara aman, etis,
+          dan bertanggung jawab agar tidak menimbulkan dampak negatif bagi diri sendiri
+          maupun orang lain. Internet sehat mencakup keamanan data, etika komunikasi,
+          pengelolaan waktu online, serta kemampuan menyaring konten yang bermanfaat.
+        </p>
+
+        <hr class="my-4">
+
+        <!-- PANDUAN -->
+        <h3 class="fw-bold mb-3">
+          Panduan Menggunakan Internet Secara Bijak
+        </h3>
+
+        <ul>
+          <li>Memeriksa kebenaran informasi sebelum membagikannya</li>
+          <li>Menggunakan bahasa yang sopan dan menghargai perbedaan pendapat</li>
+          <li>Melindungi data pribadi dan tidak membagikannya sembarangan</li>
+          <li>Menghindari tautan atau konten yang mencurigakan</li>
+          <li>Mengatur waktu penggunaan internet agar tidak berlebihan</li>
+        </ul>
+
+        <p>
+          Dengan menerapkan panduan tersebut, pengguna internet dapat terhindar
+          dari risiko digital sekaligus berkontribusi dalam menciptakan ekosistem
+          digital yang aman dan sehat.
+        </p>
+
+        <hr class="my-4">
+
+        <button class="btn btn-outline-primary btn-sm"
+        data-bs-toggle="modal"
+        data-bs-target="#infoModal">
+        Lihat Informasi
+        </button>
+
+        <!-- MODAL -->
+        <div class="modal fade" id="infoModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Informasi Edukasi</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <p>
+                InternetCerdas adalah platform edukasi literasi digital
+                yang bertujuan meningkatkan kesadaran masyarakat dalam
+                menggunakan internet secara aman dan bertanggung jawab.
+                </p>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-secondary btn-sm" data-bs-dismiss="modal">
+                Tutup
+                </button>
+            </div>
+
+            </div>
+        </div>
+        </div>
+
+
+        <!-- IMAGE LINK -->
+        <p class="fw-bold mb-2 mt-3">Sumber Eksternal:</p>
+        <a href="https://rri.co.id/iptek/1770361/pentingnya-literasi-digital-menghadapi-perubahan-teknologi-cepat"
+           target="_blank">
+          <img
+            src="assets/image/sumber eksternal.jpeg"
+            alt="Website Radio Republik Indonesia"
+            class="img-fluid rounded"
+            style="max-width: 200px;"
+          >
+        </a>
+        <p class="small fst-italic mt-2">
+          Pentingnya Literasi Digital Menghadapi Perubahan Teknologi Cepat (rri.co.id)
+        </p>
+
+        <!-- AUDIO -->
+        <div class="mt-4">
+          <p class="fw-bold mb-2">Audio Edukasi Literasi Digital</p>
+          <audio controls class="w-100">
+            <source src="assets/audio/artikel.mp3" type="audio/mpeg">
+            Browser Anda tidak mendukung audio.
+          </audio>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white py-4">
+  <div class="container text-center small">
+    © 2026 InternetCerdas. All rights reserved.
+  </div>
+</footer>
+
+<!-- SCROLL TO TOP -->
+<button id="scrollTopBtn" onclick="scrollToTop()" aria-label="Scroll ke atas">↑</button>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
